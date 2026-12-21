@@ -1,1 +1,2 @@
-https://github.com/dorotheus
+GitHub nalog: https://github.com/dorotheus
+Repozitorijum: https://github.com/dorotheus/online_sales_analysis
