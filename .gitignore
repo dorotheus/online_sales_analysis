@@ -1,0 +1,12 @@
+# Sensitive configuration (API keys, database URLs)
+config.json
+
+# Screenshots for the instructor
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
