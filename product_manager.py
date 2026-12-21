@@ -19,3 +19,11 @@ class ProductManager:
     def total_inventory_value(self):
         """Return the total value of all products in stock."""
         return sum(product.total_value() for product in self.products)
+
+    def remove_product(self, name):
+        """Remove the product with the given name. Return True if it was removed."""
+        for product in self.products:
+            if product.name.lower() == name.lower():
+                self.products.remove(product)
+                return True
+        return False
